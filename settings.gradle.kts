@@ -34,7 +34,7 @@ dependencyResolutionManagement {
             version("vulpes.base", "0.6.0")
             version("vulpes.codegen", "0.4.1")
             version("vulpes.format", "0.4.1")
-            version("mycelium", "1.8.9")
+            version("mycelium", "1.8.10")
             version("jetbrains.annotation", "26.1.0")
             version("jgit", "7.8.1.202611041320-r")
             version("logstash.logback.encoder", "9.0")
