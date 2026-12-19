@@ -36,7 +36,7 @@ dependencyResolutionManagement {
             version("vulpes.format", "0.4.1")
             version("mycelium", "1.10.0")
             version("jetbrains.annotation", "26.1.0")
-            version("jgit", "7.8.1.202611041320-r")
+            version("jgit", "8.0.0.202612020050-r")
             version("logstash.logback.encoder", "9.0")
             version("janino", "3.1.12")
             version("opentelemetry.instrumentation.alpha", "2.20.1-alpha")
